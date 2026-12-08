@@ -1,0 +1,4 @@
+Experiment No.: 21
+Aim: Experiment with auto, static, register, and extern variables.
+Concept Used: Storage classes in C (auto, static, register, extern), variable lifetime, visibility, and scope.
+Code File(s): 21_storage_classes.c

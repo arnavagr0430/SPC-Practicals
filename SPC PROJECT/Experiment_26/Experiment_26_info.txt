@@ -1,0 +1,4 @@
+Experiment No.: 26
+Aim: Implement a structure for student details. Store multiple students in an array and display their information.
+Concept Used: Structures (struct), array of structures, and dot (.) member access operator.
+Code File(s): 26_student_structure.c

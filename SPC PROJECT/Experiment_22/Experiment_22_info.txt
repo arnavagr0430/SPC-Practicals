@@ -1,0 +1,4 @@
+Experiment No.: 22
+Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+Concept Used: 1D arrays, array traversal, min/max/average calculation, and 2D arrays for matrix addition.
+Code File(s): 22(i)_student_marks_array.c, 22(ii)_matrix_addition.c

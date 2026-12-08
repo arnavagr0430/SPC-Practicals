@@ -1,0 +1,4 @@
+Experiment No.: 12
+Aim: Create a program to check a number is Armstrong or not using loop.
+Concept Used: Iterative digit extraction using modulus (%) and division (/), do-while loop, and pow() from <math.h>.
+Code File(s): 12_armstrong_number.c

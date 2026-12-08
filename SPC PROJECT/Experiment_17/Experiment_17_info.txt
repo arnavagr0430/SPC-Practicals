@@ -1,0 +1,4 @@
+Experiment No.: 17
+Aim: Write the program to print the 6x6 multiplication table pattern (rows 1 to 6).
+Concept Used: Nested for loops and formatted tabular output using printf().
+Code File(s): 17_multiplication_table_matrix.c

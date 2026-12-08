@@ -1,0 +1,4 @@
+Experiment No.: 18
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+Concept Used: Loops (for/while), jump statements (break, continue, goto), and conditional accumulation.
+Code File(s): 18(i)_fibonacci_first_10.c, 18(ii)_sum_even_numbers.c, 18(iii)_loop_control_statements.c

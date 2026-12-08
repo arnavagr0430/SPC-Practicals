@@ -1,0 +1,4 @@
+Experiment No.: 11
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+Concept Used: Entry-controlled iteration using while loop, loop counter, and accumulator variable.
+Code File(s): 11_sum_natural_numbers.c

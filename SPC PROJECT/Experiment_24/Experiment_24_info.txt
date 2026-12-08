@@ -1,0 +1,4 @@
+Experiment No.: 24
+Aim: Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+Concept Used: 2D arrays, matrix dimension compatibility check, and triple nested loops for matrix multiplication.
+Code File(s): 24_matrix_multiplication.c

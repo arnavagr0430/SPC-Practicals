@@ -1,0 +1,4 @@
+Experiment No.: 10
+Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+Concept Used: Decision-making statements (if-else, else-if ladder) and multi-way branching using switch-case.
+Code File(s): 10_grade_calculator.c

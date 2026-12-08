@@ -1,0 +1,4 @@
+Experiment No.: 8
+Aim: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+Concept Used: Conditional (ternary) operator (?:), explicit type casting, and ASCII conversion between int and char.
+Code File(s): 08_ternary_and_type_casting.c

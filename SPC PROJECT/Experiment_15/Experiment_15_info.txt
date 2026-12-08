@@ -1,0 +1,4 @@
+Experiment No.: 15
+Aim: Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant, (ii) To check whether a number is positive, negative or zero.
+Concept Used: switch-case statement, fall-through cases, relational expressions in switch, and character classification.
+Code File(s): 15(i)_vowel_or_consonant.c, 15(ii)_number_sign.c

@@ -1,0 +1,4 @@
+Experiment No.: 30
+Aim: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+Concept Used: String handling (<string.h>), strlen, strcpy, strcat, strcmp, custom string reversal, and do-while menu.
+Code File(s): 30_string_functions_menu.c

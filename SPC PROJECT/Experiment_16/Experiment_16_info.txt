@@ -1,0 +1,4 @@
+Experiment No.: 16
+Aim: Write a program to print the left-aligned and right-aligned star triangle patterns.
+Concept Used: Nested for loops, row-column indexing, and spacing control for pattern printing.
+Code File(s): 16(i)_star_patterns.c, 16(ii)_star_patterns.c

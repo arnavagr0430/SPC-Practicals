@@ -1,0 +1,4 @@
+Experiment No.: 27
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+Concept Used: Structures (struct), structure variables, and unit conversion (12 inches = 1 foot).
+Code File(s): 27_distance_addition.c

@@ -1,0 +1,4 @@
+Experiment No.: 25
+Aim: Use array concept to find transpose of a Matrix.
+Concept Used: 2D arrays and row-column index swapping for matrix transposition.
+Code File(s): 25_matrix_transpose.c
