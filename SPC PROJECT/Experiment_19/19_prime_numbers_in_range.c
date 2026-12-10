@@ -7,17 +7,12 @@ int isPrime(int n)
         if (n % i == 0)
             return 0;
     }
-
-    return 1;
 }
-
 int main()
 {
     int start, end;
-
     printf("Enter starting and ending intervals: ");
     scanf("%d %d", &start, &end);
-
     printf("Prime numbers between %d and %d:\n", start, end);
 
     for (int i = start; i <= end; i++)
@@ -25,8 +20,6 @@ int main()
         if (isPrime(i))
             printf("%d ", i);
     }
-
     printf("\n");
-
     return 0;
 }
