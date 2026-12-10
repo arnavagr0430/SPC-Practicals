@@ -6,7 +6,6 @@ struct Employee
     float salary;
     int scores[3];
 };
-
 int main()
 {
     struct Employee emp[5];
@@ -14,7 +13,6 @@ int main()
     for (int i = 0; i < 5; i++)
     {
         printf("\nEnter details of Employee %d:\n", i + 1);
-
         printf("Employee ID: ");
         scanf("%d", &emp[i].id);
 
@@ -25,16 +23,13 @@ int main()
         scanf("%f", &emp[i].salary);
 
         printf("Enter three performance scores:\n");
-
         for (int j = 0; j < 3; j++)
         {
             scanf("%d", &emp[i].scores[j]);
         }
     }
 
-    // Display employee information
     printf("\n----- Employee Records -----\n");
-
     for (int i = 0; i < 5; i++)
     {
         printf("\nEmployee ID: %d\n", emp[i].id);
@@ -47,7 +42,6 @@ int main()
         {
             printf("%d ", emp[i].scores[j]);
         }
-
         printf("\n");
     }
     return 0;
