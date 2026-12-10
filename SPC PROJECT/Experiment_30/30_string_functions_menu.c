@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 
-reverseString(char str[])
+void reverseString(char str[])
 {
     int i, j;
     char temp;
