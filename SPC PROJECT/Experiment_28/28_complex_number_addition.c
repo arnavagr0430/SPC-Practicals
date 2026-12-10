@@ -8,9 +8,7 @@ struct Complex
 int main()
 {
     struct Complex c1, c2, sum;
-
     printf("Enter first complex number:\n");
-
     printf("Real part: ");
     scanf("%f", &c1.real);
 
@@ -18,7 +16,6 @@ int main()
     scanf("%f", &c1.imaginary);
 
     printf("\nEnter second complex number:\n");
-
     printf("Real part: ");
     scanf("%f", &c2.real);
 
